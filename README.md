@@ -19,20 +19,16 @@ With hands-on experience in **frontend development**, **testing**, and **UI/UX d
 ---
 
 ## ⚒️ Skills & Expertise
+### **BrainBox – E-learning Platform**
+> *A scalable online learning platform for learners, teachers, and admins.*
+- **Role:** Frontend Developer & Tester
+- **Tech:** Next.js, NestJS, Swagger, Figma  
+- [🔗 View Project](https://github.com/yuhtnguyen/brainbox)
 
-### **Programming**
+---
 
-<!--
-**yuhtnguyen/yuhtnguyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### **GCIF – Capstone Project Management System**
+> *A system to manage thesis groups and defense results, with Excel import feature.*
+- **Role:** Frontend Developer, Tester & Designer
+- **Tech:** React, Ant Design, Next.js  
+- [🔗 View Project](https://github.com/yuhtnguyen/gcif)
